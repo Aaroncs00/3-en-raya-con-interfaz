@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #1e1e1e;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  text-align: center;
+}
+
+#nombres {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#nombres input {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: none;
+  width: 200px;
+}
+
+#nombres button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #4FC3F7;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #000;
+}
+
+#nombres button:hover {
+  background-color: #039be5;
+}
+
+#marcador {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+#game {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background-color: #333;
+  border: 2px solid #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cell:hover {
+  background-color: #444;
+}
+
+.cell.X {
+  color: #4FC3F7;
+}
+
+.cell.O {
+  color: #FF8A65;
+}
+
+#mensaje {
+  text-align: center;
+}
+
+.mensaje-oculto {
+  display: none;
+}
+
+#boton-reiniciar {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #4FC3F7;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #000;
+}
+
+#boton-reiniciar:hover {
+  background-color: #039be5;
+}
+
+.oculto {
+  display: none;
+}

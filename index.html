@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3 en Raya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Juego 3 en Raya</h1>
+
+  <div id="nombres">
+    <input type="text" id="nombreX" placeholder="Nombre del jugador X" />
+    <input type="text" id="nombreO" placeholder="Nombre del jugador O" />
+    <button id="boton-empezar">Empezar</button>
+  </div>
+
+  <div id="marcador" class="oculto">
+    <p><strong>Turno de:</strong> <span id="turno-actual">Jugador</span></p>
+    <p>
+      <span id="puntajeX">X: 0</span> |
+      <span id="puntajeO">O: 0</span>
+    </p>
+  </div>
+
+  <div id="game" class="oculto">
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+    <div class="cell" data-cell></div>
+  </div>
+
+  <div id="mensaje" class="mensaje-oculto oculto">
+    <p id="mensaje-texto"></p>
+    <button id="boton-reiniciar">Reiniciar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
